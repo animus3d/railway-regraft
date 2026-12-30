@@ -1,0 +1,4 @@
+47.4
+I anneal terminal graphs using incremental shortest paths, bridge lengths and population. I rebuild local corridors with movable Steiner junctions, a mixed-integer choice of compatible service patches and a final cable tightening pass.
+Reusing existing routes to reach new catchments let me remove costly bends and feeders together.
+Demand alone can underestimate how many people a real network reaches or how well its outer stops are connected.
